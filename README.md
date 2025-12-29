@@ -29,7 +29,7 @@ Compile it:
 
     make sum
 
-Test table in `sum_tests.txt:
+Test table in `sum_tests.txt`:
 
     1 = 1 ? 0
     1 2 = 3 ? 0
